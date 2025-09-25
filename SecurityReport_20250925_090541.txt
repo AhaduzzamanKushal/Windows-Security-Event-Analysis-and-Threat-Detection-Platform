@@ -1,0 +1,548 @@
+PC SECURITY MONITORING REPORT
+==================================================
+
+Generated: 2025-09-25 09:05:41
+Computer: MAK
+User: kusha
+
+SUSPICIOUS FINDINGS:
+------------------------------
+1. Event ID 4625: Failed Logon (potential brute force) (Count: 1, Severity: HIGH)
+2. Suspicious Software: Brave (Risk: MEDIUM)
+
+==================================================
+
+EVENT LOG DETAILS:
+------------------------------
+Time: /Date(1758768387552)/
+Event ID: 256
+Log: Application
+Level: Information
+Message: [8664:8532:0925/084627.550:INFO:chrome\browser\extensions\extension_garbage_collector.cc:184] Garbage collection for extensions on file thread is complete.
+
+Time: /Date(1758768361170)/
+Event ID: 16384
+Log: Application
+Level: Information
+Message: Successfully scheduled Software Protection service for re-start at 2125-09-01T02:46:01Z. Reason: RulesEngine.
+
+Time: /Date(1758768330930)/
+Event ID: 16394
+Log: Application
+Level: Information
+Message: Offline downlevel migration succeeded.
+
+Time: /Date(1758767523961)/
+Event ID: 10016
+Log: System
+Level: Warning
+Message: The application-specific permission settings do not grant Local Activation permission for the COM Server application with CLSID 
+{2593F8B9-4EAF-457C-B68A-50F6B8EA6B54}
+ and APPID 
+{15C20B67-12E7-4BB6-92BB-7AFF07997402}
+ to the user MAK\kusha SID (S-1-5-21-314508355-4241793258-2849104149-1001) from address LocalHost (Using LRPC) running in the application container Unavailable SID (Unavailable). This security permission can be modified using the Component Services administrative tool.
+
+Time: /Date(1758767499674)/
+Event ID: 10001
+Log: Application
+Level: Information
+Message: Ending session 1 started ?2025?-?09?-?25T02:31:39.671555200Z.
+
+Time: /Date(1758767499672)/
+Event ID: 10000
+Log: Application
+Level: Information
+Message: Starting session 1 - ?2025?-?09?-?25T02:31:39.671555200Z.
+
+Time: /Date(1758767456459)/
+Event ID: 36
+Log: System
+Level: Error
+Message: The shadow copies of volume C: were aborted because the shadow copy storage could not grow due to a user imposed limit.
+
+Time: /Date(1758767437223)/
+Event ID: 10016
+Log: System
+Level: Warning
+Message: The application-specific permission settings do not grant Local Activation permission for the COM Server application with CLSID 
+{2593F8B9-4EAF-457C-B68A-50F6B8EA6B54}
+ and APPID 
+{15C20B67-12E7-4BB6-92BB-7AFF07997402}
+ to the user MAK\kusha SID (S-1-5-21-314508355-4241793258-2849104149-1001) from address LocalHost (Using LRPC) running in the application container MicrosoftWindows.Client.WebExperience_525.24401.50.0_x64__cw5n1h2txyewy SID (Unavailable). This security permission can be modifi
+
+Time: /Date(1758767244436)/
+Event ID: 16384
+Log: Application
+Level: Information
+Message: Successfully scheduled Software Protection service for re-start at 2125-09-01T02:27:24Z. Reason: RulesEngine.
+
+Time: /Date(1758767221468)/
+Event ID: 7040
+Log: System
+Level: Information
+Message: The start type of the Background Intelligent Transfer Service service was changed from auto start to demand start.
+
+Time: /Date(1758767214153)/
+Event ID: 16394
+Log: Application
+Level: Information
+Message: Offline downlevel migration succeeded.
+
+Time: /Date(1758767096298)/
+Event ID: 7040
+Log: System
+Level: Information
+Message: The start type of the Background Intelligent Transfer Service service was changed from demand start to auto start.
+
+Time: /Date(1758767046892)/
+Event ID: 16
+Log: System
+Level: Information
+Message: The access history in hive \??\C:\Users\kusha\AppData\Local\Packages\Microsoft.WindowsNotepad_8wekyb3d8bbwe\SystemAppData\Helium\UserClasses.dat was cleared updating 25 keys and creating 6 modified pages.
+
+Time: /Date(1758767046888)/
+Event ID: 16
+Log: System
+Level: Information
+Message: The access history in hive \??\C:\Users\kusha\AppData\Local\Packages\Microsoft.WindowsNotepad_8wekyb3d8bbwe\SystemAppData\Helium\User.dat was cleared updating 26 keys and creating 4 modified pages.
+
+Time: /Date(1758767039890)/
+Event ID: 16384
+Log: Application
+Level: Information
+Message: Successfully scheduled Software Protection service for re-start at 2125-09-01T02:23:59Z. Reason: RulesEngine.
+
+Time: /Date(1758767031221)/
+Event ID: 114
+Log: System
+Level: Information
+Message: Removed URL (http://*:2869/upnp/eventing/) from URL group (0xFE00000520000002). Process Id 0x410C Executable path \Device\HarddiskVolume6\Windows\System32\svchost.exe, User S-1-5-19
+
+Time: /Date(1758767031194)/
+Event ID: 7040
+Log: System
+Level: Information
+Message: The start type of the Background Intelligent Transfer Service service was changed from auto start to demand start.
+
+Time: /Date(1758767009601)/
+Event ID: 16394
+Log: Application
+Level: Information
+Message: Offline downlevel migration succeeded.
+
+Time: /Date(1758766907274)/
+Event ID: 113
+Log: System
+Level: Information
+Message: Attempted to add URL (http://*:2869/upnp/eventing/) to URL group (0xFE00000520000002). Status: 0x0. Process Id 0x410C Executable path \Device\HarddiskVolume6\Windows\System32\svchost.exe, User S-1-5-19
+
+Time: /Date(1758766907263)/
+Event ID: 114
+Log: System
+Level: Information
+Message: Removed URL (http://*:2869/upnp/eventing/) from URL group (0xFE00000320000002). Process Id 0x410C Executable path \Device\HarddiskVolume6\Windows\System32\svchost.exe, User S-1-5-19
+
+Time: /Date(1758766907241)/
+Event ID: 113
+Log: System
+Level: Information
+Message: Attempted to add URL (http://*:2869/upnp/eventing/) to URL group (0xFE00000320000002). Status: 0x0. Process Id 0x410C Executable path \Device\HarddiskVolume6\Windows\System32\svchost.exe, User S-1-5-19
+
+Time: /Date(1758766907231)/
+Event ID: 114
+Log: System
+Level: Information
+Message: Removed URL (http://*:2869/upnp/eventing/) from URL group (0xFE00000320000001). Process Id 0x410C Executable path \Device\HarddiskVolume6\Windows\System32\svchost.exe, User S-1-5-19
+
+Time: /Date(1758766874127)/
+Event ID: 113
+Log: System
+Level: Information
+Message: Attempted to add URL (http://*:2869/upnp/eventing/) to URL group (0xFE00000320000001). Status: 0x0. Process Id 0x410C Executable path \Device\HarddiskVolume6\Windows\System32\svchost.exe, User S-1-5-19
+
+Time: /Date(1758766874118)/
+Event ID: 114
+Log: System
+Level: Information
+Message: Removed URL (http://*:2869/upnp/eventing/) from URL group (0xFE00000520000001). Process Id 0x410C Executable path \Device\HarddiskVolume6\Windows\System32\svchost.exe, User S-1-5-19
+
+Time: /Date(1758766869573)/
+Event ID: 113
+Log: System
+Level: Information
+Message: Attempted to add URL (http://*:2869/upnp/eventing/) to URL group (0xFE00000520000001). Status: 0x0. Process Id 0x410C Executable path \Device\HarddiskVolume6\Windows\System32\svchost.exe, User S-1-5-19
+
+Time: /Date(1758766865109)/
+Event ID: 7040
+Log: System
+Level: Information
+Message: The start type of the Background Intelligent Transfer Service service was changed from demand start to auto start.
+
+Time: /Date(1758766838329)/
+Event ID: 256
+Log: Application
+Level: Information
+Message: [8664:8532:0925/082038.328:INFO:chrome\browser\extensions\extension_garbage_collector.cc:184] Garbage collection for extensions on file thread is complete.
+
+Time: /Date(1758766746697)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.36.32532. Product Version: 14.36.32532. Product Language: 1033. Manufacturer: Microsoft Corporation. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766746647)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.17. Product Version: 9.0.30729. Product Language: 1033. Manufacturer: Microsoft Corporation. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766746599)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.36.32532. Product Version: 14.36.32532. Product Language: 1033. Manufacturer: Microsoft Corporation. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766746546)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: Microsoft Visual C++ 2010  x86 Redistributable - 10.0.30319. Product Version: 10.0.30319. Product Language: 0. Manufacturer: Microsoft Corporation. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766746501)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: Microsoft Visual C++ 2022 X86 Additional Runtime - 14.36.32532. Product Version: 14.36.32532. Product Language: 1033. Manufacturer: Microsoft Corporation. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766746452)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: Windows Subsystem for Linux. Product Version: 2.5.7.0. Product Language: 1033. Manufacturer: Microsoft Corporation. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766745578)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: ASUS Update Helper. Product Version: 1.3.107.141. Product Language: 1033. Manufacturer: ASUSTeK Computer Inc.. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766745500)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: VMware Workstation. Product Version: 17.6.3. Product Language: 1033. Manufacturer: VMware, Inc.. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766744137)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.6161. Product Version: 9.0.30729.6161. Product Language: 1033. Manufacturer: Microsoft Corporation. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766744088)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: ROG Live Service. Product Version: 3.1.15.0. Product Language: 1033. Manufacturer: ASUSTek COMPUTER INC.. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766743986)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.6161. Product Version: 9.0.30729.6161. Product Language: 1033. Manufacturer: Microsoft Corporation. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766743937)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: Java(TM) SE Development Kit 24.0.1 (64-bit). Product Version: 24.0.1.0. Product Language: 1033. Manufacturer: Oracle Corporation. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766743165)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: Oracle VirtualBox 7.1.2. Product Version: 7.1.2. Product Language: 1033. Manufacturer: Oracle and/or its affiliates. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766742731)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: Microsoft Visual C++ 2022 X64 Additional Runtime - 14.36.32532. Product Version: 14.36.32532. Product Language: 1033. Manufacturer: Microsoft Corporation. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766742681)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: Tenable Nessus (x64). Product Version: 10.8.4.20028. Product Language: 1033. Manufacturer: Tenable, Inc.. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766741939)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: Office 16 Click-to-Run Licensing Component. Product Version: 16.0.19029.20208. Product Language: 0. Manufacturer: Microsoft Corporation. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766741829)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: Office 16 Click-to-Run Extensibility Component. Product Version: 16.0.19127.20154. Product Language: 0. Manufacturer: Microsoft Corporation. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766741733)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: Flameshot. Product Version: 12.1.0. Product Language: 1033. Manufacturer: flameshot-org. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766741507)/
+Event ID: 1035
+Log: Application
+Level: Information
+Message: Windows Installer reconfigured the product. Product Name: Microsoft Teams Meeting Add-in for Microsoft Office. Product Version: 1.25.18302. Product Language: 1033. Manufacturer: Microsoft. Reconfiguration success or error status: 0.
+
+Time: /Date(1758766670670)/
+Event ID: 7040
+Log: System
+Level: Information
+Message: The start type of the Background Intelligent Transfer Service service was changed from auto start to demand start.
+
+Time: /Date(1758766648905)/
+Event ID: 903
+Log: Application
+Level: Information
+Message: The Software Protection service has stopped.
+
+
+Time: /Date(1758766648898)/
+Event ID: 16384
+Log: Application
+Level: Information
+Message: Successfully scheduled Software Protection service for re-start at 2125-09-01T02:17:28Z. Reason: RulesEngine.
+
+Time: /Date(1758766643445)/
+Event ID: 16
+Log: System
+Level: Information
+Message: The access history in hive \??\C:\Users\kusha\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\Settings\settings.dat was cleared updating 2 keys and creating 1 modified pages.
+
+
+INSTALLED SOFTWARE:
+------------------------------
+Name: 7-Zip 23.01 (x64)
+Version: 23.01
+Publisher: Igor Pavlov
+
+Name: ASUS Framework Service
+Version: 4.2.4.4
+Publisher: ASUSTeK Computer Inc.
+
+Name: ASUS Update Helper
+Version: 1.3.107.141
+Publisher: ASUSTeK Computer Inc.
+
+Name: Android Studio
+Version: 2024.3
+Publisher: Google LLC
+
+Name: Armoury Crate Service
+Version: 6.2.11
+Publisher: ASUSTeK COMPUTER INC.
+
+Name: Audacity 3.7.4
+Version: 3.7.4
+Publisher: Audacity Team
+
+Name: Brave
+Version: 140.1.82.172
+Publisher: Brave Software Inc
+
+Name: Cisco Packet Tracer 8.2.2 64Bit
+Version: 8.2.2.400
+Publisher: Cisco Systems, Inc.
+
+Name: Docker Desktop
+Version: 4.43.2
+Publisher: Docker Inc.
+
+Name: EKSA Gaming Headset Device
+Version: 5.18
+Publisher: EKSA, Inc.
+
+Name: Flameshot
+Version: 12.1.0
+Publisher: flameshot-org
+
+Name: Genymotion version 3.9.0
+Version: 3.9.0
+Publisher: Genymobile
+
+Name: Google Chrome
+Version: 140.0.7339.186
+Publisher: Google LLC
+
+Name: HxD Hex Editor 2.5
+Version: 2.5
+Publisher: Maël Hörz
+
+Name: Java(TM) SE Development Kit 24.0.1 (64-bit)
+Version: 24.0.1.0
+Publisher: Oracle Corporation
+
+Name: KMPlayer 64X (remove only)
+Version: 2025.1.21.12
+Publisher: PandoraTV
+
+Name: KeePass Password Safe 2.58
+Version: 2.58
+Publisher: Dominik Reichl
+
+Name: LAV Filters 0.74.1
+Version: 0.74.1
+Publisher: Hendrik Leppkes
+
+Name: MEmu
+Version: 9.2.3.0
+Publisher: Microvirt Software Technology Co., Ltd.
+
+Name: MSI Afterburner 4.6.5
+Version: 4.6.5
+Publisher: MSI Co., LTD
+
+Name: Mem Reduct
+Version: 3.4
+Publisher: Henry++
+
+Name: Microsoft 365 Apps for enterprise - en-us
+Version: 16.0.19127.20240
+Publisher: Microsoft Corporation
+
+Name: Microsoft Edge
+Version: 140.0.3485.81
+Publisher: Microsoft Corporation
+
+Name: Microsoft Edge WebView2 Runtime
+Version: 140.0.3485.81
+Publisher: Microsoft Corporation
+
+Name: Microsoft OneDrive
+Version: 25.164.0824.0003
+Publisher: Microsoft Corporation
+
+Name: Microsoft Teams Meeting Add-in for Microsoft Office
+Version: 1.25.18302
+Publisher: Microsoft
+
+Name: Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.17
+Version: 9.0.30729
+Publisher: Microsoft Corporation
+
+Name: Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.6161
+Version: 9.0.30729.6161
+Publisher: Microsoft Corporation
+
+Name: Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.6161
+Version: 9.0.30729.6161
+Publisher: Microsoft Corporation
+
+Name: Microsoft Visual C++ 2010  x86 Redistributable - 10.0.30319
+Version: 10.0.30319
+Publisher: Microsoft Corporation
+
+Name: Microsoft Visual C++ 2015-2022 Redistributable (x64) - 14.36.32532
+Version: 14.36.32532.0
+Publisher: Microsoft Corporation
+
+Name: Microsoft Visual C++ 2015-2022 Redistributable (x86) - 14.36.32532
+Version: 14.36.32532.0
+Publisher: Microsoft Corporation
+
+Name: Microsoft Visual C++ 2022 X64 Additional Runtime - 14.36.32532
+Version: 14.36.32532
+Publisher: Microsoft Corporation
+
+Name: Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.36.32532
+Version: 14.36.32532
+Publisher: Microsoft Corporation
+
+Name: Microsoft Visual C++ 2022 X86 Additional Runtime - 14.36.32532
+Version: 14.36.32532
+Publisher: Microsoft Corporation
+
+Name: Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.36.32532
+Version: 14.36.32532
+Publisher: Microsoft Corporation
+
+Name: Mozilla Firefox (x64 en-US)
+Version: 142.0
+Publisher: Mozilla
+
+Name: Mozilla Maintenance Service
+Version: 139.0.1
+Publisher: Mozilla
+
+Name: MuseHub
+Version: 2.3.8.1908
+Publisher: Muse Group
+
+Name: NVIDIA Graphics Driver 555.97
+Version: 555.97
+Publisher: NVIDIA Corporation
+
+Name: NVIDIA Install Application
+Version: 2.1002.418.0
+Publisher: NVIDIA Corporation
+
+Name: Npcap OEM
+Version: 1.72
+Publisher: Nmap Project
+
+Name: OBS Studio
+Version: 31.0.0
+Publisher: OBS Project
+
+Name: Office 16 Click-to-Run Extensibility Component
+Version: 16.0.19127.20154
+Publisher: Microsoft Corporation
+
+Name: Office 16 Click-to-Run Licensing Component
+Version: 16.0.19029.20208
+Publisher: Microsoft Corporation
+
+Name: Oracle VirtualBox 7.1.2
+Version: 7.1.2
+Publisher: Oracle and/or its affiliates
+
+Name: Pentablet
+Version: 4.0.8.250305
+Publisher: XPPen Technology
+
+Name: ROG Live Service
+Version: 3.1.15.0
+Publisher: ASUSTek COMPUTER INC.
+
+Name: SHAREit
+Version: 5.1.0.7
+Publisher: SmartMedia4U Technology Pte.Ltd
+
+Name: Sublime Text
+Version: Unknown
+Publisher: Sublime HQ Pty Ltd
+
+Name: Tenable Nessus (x64)
+Version: 10.8.4.20028
+Publisher: Tenable, Inc.
+
+Name: VLC media player
+Version: 3.0.21
+Publisher: VideoLAN
+
+Name: VMware Workstation
+Version: 17.6.3
+Publisher: VMware, Inc.
+
+Name: Windows Subsystem for Linux
+Version: 2.5.7.0
+Publisher: Microsoft Corporation
+
+Name: XAMPP
+Version: 8.2.12-0
+Publisher: Apache Friends
+
